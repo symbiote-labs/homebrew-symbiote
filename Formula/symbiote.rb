@@ -3,28 +3,28 @@
 class Symbiote < Formula
   desc "Terminal client for the Symbiote Orchestrator platform"
   homepage "https://github.com/symbiote-labs/symbiote-cli-dist"
-  version "3.6.1"
+  version "3.7.0"
   license "Proprietary"
 
   on_macos do
     on_arm do
-      url "https://github.com/symbiote-labs/symbiote-cli-dist/releases/download/cli-v3.6.1/symbiote-3.6.1-aarch64-apple-darwin.tar.gz"
-      sha256 "5965678122d7fc2e3693a238461c9139181a91604d4ef2aae473f50f67b9bdcf"
+      url "https://github.com/symbiote-labs/symbiote-cli-dist/releases/download/cli-v3.7.0/symbiote-3.7.0-aarch64-apple-darwin.tar.gz"
+      sha256 "b8b1c88c5489a209644fd389c5895f927fc92d89abd6e236b8a675b97f20991d"
     end
     on_intel do
-      url "https://github.com/symbiote-labs/symbiote-cli-dist/releases/download/cli-v3.6.1/symbiote-3.6.1-x86_64-apple-darwin.tar.gz"
-      sha256 "1d1117d5896b5775e0fc1291bb6fb191659e47949efa595d27c371efe6321cdc"
+      url "https://github.com/symbiote-labs/symbiote-cli-dist/releases/download/cli-v3.7.0/symbiote-3.7.0-x86_64-apple-darwin.tar.gz"
+      sha256 "f2ab17c7746e1da08e0764b229d007ea1f3bdbb8564b78401ef2f2769355f78e"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/symbiote-labs/symbiote-cli-dist/releases/download/cli-v3.6.1/symbiote-3.6.1-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "2078e5eba97ce2f2dae4c11e8a94156776de7943fc844f75f07872562226d8d1"
+      url "https://github.com/symbiote-labs/symbiote-cli-dist/releases/download/cli-v3.7.0/symbiote-3.7.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "f06abb0788415bbdb71b3a42af52c85e3d2f0d3b4b5b1c24e70f515bde7795a9"
     end
     on_intel do
-      url "https://github.com/symbiote-labs/symbiote-cli-dist/releases/download/cli-v3.6.1/symbiote-3.6.1-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "d3453ad1c929caab41a41736c8687455f5cdeb07778887b803b9346c44348d4a"
+      url "https://github.com/symbiote-labs/symbiote-cli-dist/releases/download/cli-v3.7.0/symbiote-3.7.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "e8e82c386dbbb8e2f5e4eb13aac24ed5c55d6ea31660ac157601a5ad72362779"
     end
   end
 
