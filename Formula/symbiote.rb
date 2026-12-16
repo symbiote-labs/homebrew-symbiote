@@ -3,28 +3,28 @@
 class Symbiote < Formula
   desc "Terminal client for the Symbiote Orchestrator platform"
   homepage "https://github.com/symbiote-labs/symbiote-cli-dist"
-  version "3.10.0"
+  version "3.10.1"
   license "Proprietary"
 
   on_macos do
     on_arm do
-      url "https://github.com/symbiote-labs/symbiote-cli-dist/releases/download/cli-v3.10.0/symbiote-3.10.0-aarch64-apple-darwin.tar.gz"
-      sha256 "ffb326271a19352598059e7465179066a147d6b952fdee1eed0d44b94549b18a"
+      url "https://github.com/symbiote-labs/symbiote-cli-dist/releases/download/cli-v3.10.1/symbiote-3.10.1-aarch64-apple-darwin.tar.gz"
+      sha256 "f49b6ce2a4d1306d1e0f6760fdc67f0f9c9e6461e340332cc2c974701451a135"
     end
     on_intel do
-      url "https://github.com/symbiote-labs/symbiote-cli-dist/releases/download/cli-v3.10.0/symbiote-3.10.0-x86_64-apple-darwin.tar.gz"
-      sha256 "ccefec09da51336965352712fd7aab75625b03f9537f1ec3de4f3cc461b7ccac"
+      url "https://github.com/symbiote-labs/symbiote-cli-dist/releases/download/cli-v3.10.1/symbiote-3.10.1-x86_64-apple-darwin.tar.gz"
+      sha256 "78a70c049f76a774d571d5fd7917f2153d247052f0470ed07084e1d9c8d7e0f7"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/symbiote-labs/symbiote-cli-dist/releases/download/cli-v3.10.0/symbiote-3.10.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "fff2182767217b1f68e843c8ede1ec6bd11bc5db79101794364f6788f1b45229"
+      url "https://github.com/symbiote-labs/symbiote-cli-dist/releases/download/cli-v3.10.1/symbiote-3.10.1-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "bb94a1fc2e8217e8e9fb2e9fc9a28f3881c4a672eead7ceac60137975bd660fb"
     end
     on_intel do
-      url "https://github.com/symbiote-labs/symbiote-cli-dist/releases/download/cli-v3.10.0/symbiote-3.10.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "cac7e7505aa32df597640178f2efd2cb267ddc7efb6d6e6b15bb426b9aee4644"
+      url "https://github.com/symbiote-labs/symbiote-cli-dist/releases/download/cli-v3.10.1/symbiote-3.10.1-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "73402e6cbccef1850b5aabea9eb998004263fb0c21dee82bfb4bcfe47bc5bd77"
     end
   end
 
