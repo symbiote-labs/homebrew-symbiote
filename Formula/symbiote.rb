@@ -3,28 +3,28 @@
 class Symbiote < Formula
   desc "Terminal client for the Symbiote Orchestrator platform"
   homepage "https://github.com/symbiote-labs/symbiote-cli-dist"
-  version "3.9.0"
+  version "3.10.0"
   license "Proprietary"
 
   on_macos do
     on_arm do
-      url "https://github.com/symbiote-labs/symbiote-cli-dist/releases/download/cli-v3.9.0/symbiote-3.9.0-aarch64-apple-darwin.tar.gz"
-      sha256 "8b30b2fdf3124e09c792da403e049da76324bfcd60faee4ab2dcb4eb3912d90e"
+      url "https://github.com/symbiote-labs/symbiote-cli-dist/releases/download/cli-v3.10.0/symbiote-3.10.0-aarch64-apple-darwin.tar.gz"
+      sha256 "ffb326271a19352598059e7465179066a147d6b952fdee1eed0d44b94549b18a"
     end
     on_intel do
-      url "https://github.com/symbiote-labs/symbiote-cli-dist/releases/download/cli-v3.9.0/symbiote-3.9.0-x86_64-apple-darwin.tar.gz"
-      sha256 "2b951c3255579b2e715afc80aa1355fd07db9b79c9ce2f23e6b78f44b9ceec98"
+      url "https://github.com/symbiote-labs/symbiote-cli-dist/releases/download/cli-v3.10.0/symbiote-3.10.0-x86_64-apple-darwin.tar.gz"
+      sha256 "ccefec09da51336965352712fd7aab75625b03f9537f1ec3de4f3cc461b7ccac"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/symbiote-labs/symbiote-cli-dist/releases/download/cli-v3.9.0/symbiote-3.9.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "36b59189854efd9c973970d46f532eda8fb0f90c11b2e656d36ee569bcc4c67e"
+      url "https://github.com/symbiote-labs/symbiote-cli-dist/releases/download/cli-v3.10.0/symbiote-3.10.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "fff2182767217b1f68e843c8ede1ec6bd11bc5db79101794364f6788f1b45229"
     end
     on_intel do
-      url "https://github.com/symbiote-labs/symbiote-cli-dist/releases/download/cli-v3.9.0/symbiote-3.9.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "931ab04a2c03147af143b3990cf599e7c1db88f557fb631479ea0357a218b33f"
+      url "https://github.com/symbiote-labs/symbiote-cli-dist/releases/download/cli-v3.10.0/symbiote-3.10.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "cac7e7505aa32df597640178f2efd2cb267ddc7efb6d6e6b15bb426b9aee4644"
     end
   end
 
